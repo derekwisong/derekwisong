@@ -4,7 +4,7 @@ quantitative research tools at top-tier hedge funds and trading firms.
 
 ## Open source
 
-### [Datui](https://github.com/derekwisong/datui) &nbsp;⭐ 130+
+### [Datui](https://github.com/derekwisong/datui) &nbsp;⭐ 140+
 
 A terminal UI for exploring tabular data — handles massive partitioned datasets, local and
 in the cloud (S3/GCS). Rust.
